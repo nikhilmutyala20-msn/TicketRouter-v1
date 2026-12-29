@@ -126,7 +126,7 @@ function App() {
           </div>
 
           <div className="profile">
-            <div className="avatar">SR</div>
+            <div className="avatar">MSN</div>
             <div className="profile-info">
               <strong>Support Manager</strong>
               <span>{role} Account</span>
@@ -171,7 +171,7 @@ function App() {
               <span />
             </button>
 
-            <div className="topbar-avatar">SR</div>
+            <div className="topbar-avatar">MSN</div>
           </div>
         </header>
 
